@@ -34,7 +34,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 
 | Area | Approx. entries |
 | --- | ---: |
-| 🎮 Open-source games | 275 unique |
+| 🎮 Open-source games | 276 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
 | 🧩 Engines & frameworks | 22 unique |
 | 🛠️ Tools & libraries | 15 unique |
@@ -111,6 +111,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[Caesaria](https://github.com/dalerank/caesaria-game)** — Open-source Caesar III-inspired city-building project.
 - **[Egregoria](https://github.com/Uriopass/Egregoria)** — Indie city builder inspired by modern city simulators.
 - **[Freeserf.net](https://github.com/Pyrdacor/freeserf.net)** — Open-source reimplementation of The Settlers I.
+- **[Contextville](https://github.com/hollowbit-dev/contextville)** — Cozy 3D city builder that runs in a local browser window and pays for buildings with the output tokens of your Claude Code sessions.
 
 ## RPG & roguelike
 
