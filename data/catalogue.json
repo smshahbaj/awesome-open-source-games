@@ -5,7 +5,7 @@
   "counts": {
     "games": 276,
     "reimplementations": 50,
-    "engines": 22,
+    "engines": 23,
     "tools": 15
   },
   "entries": {
@@ -1748,6 +1748,11 @@
         "name": "Stride",
         "url": "https://github.com/stride3d/stride",
         "description": "C# game engine with modern tooling."
+      },
+      {
+        "name": "ThreeNative",
+        "url": "https://github.com/ThreeNativeHQ/threenative-engine",
+        "description": "MIT-licensed Three.js and TypeScript game framework with a native C++ host for desktop and Android."
       },
       {
         "name": "Urho3D",

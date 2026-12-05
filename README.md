@@ -36,7 +36,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 | --- | ---: |
 | 🎮 Open-source games | 275 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
-| 🧩 Engines & frameworks | 22 unique |
+| 🧩 Engines & frameworks | 23 unique |
 | 🛠️ Tools & libraries | 15 unique |
 | 📚 Learning resources | 10+ |
 | 🌍 Platforms | Windows · Linux · macOS · Android · Web · BSD · consoles* |
@@ -525,6 +525,7 @@ These are **development technologies**, not games. Keeping them separate avoids 
 - **[Urho3D](https://github.com/urho3d/Urho3D)** — Lightweight C++ 2D/3D engine.
 - **[Ren'Py](https://github.com/renpy/renpy)** — Visual-novel engine.
 - **[GDevelop](https://github.com/4ian/GDevelop)** — Open-source no-code/low-code game engine.
+- **[ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine)** — MIT-licensed Three.js and TypeScript game framework with a native C++ host for desktop and Android.
 
 ---
 
