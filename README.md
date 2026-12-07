@@ -210,6 +210,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[C4](https://github.com/kenrick95/c4)** — Connect Four with AI in HTML/CSS/JS.
 - **[FreeCol](https://github.com/FreeCol/freecol)** — Turn-based strategy game inspired by Colonization.
 - **[OpenPanzer](https://github.com/nicupavel/openpanzer)** — Browser-based Panzer General-style strategy game.
+- **[Paper Generals](https://github.com/hehehai/papergenerals)** — Hand-drawn bilingual Chess and Xiangqi (Chinese chess) browser game with AI opponents, daily puzzles, and custom piece drawing.
 
 ## MMO & multiplayer
 
