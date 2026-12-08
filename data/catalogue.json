@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 276,
+    "games": 277,
     "reimplementations": 50,
     "engines": 23,
     "tools": 15
@@ -239,6 +239,11 @@
         "name": "Colobot",
         "url": "https://github.com/colobot/colobot",
         "description": "Real-time strategy game where programming is part of the gameplay."
+      },
+      {
+        "name": "Contextville",
+        "url": "https://github.com/hollowbit-dev/contextville",
+        "description": "Cozy 3D city builder that runs in a local browser window and pays for buildings with the output tokens of your Claude Code sessions."
       },
       {
         "name": "Craft",
