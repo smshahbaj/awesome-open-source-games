@@ -318,6 +318,7 @@ Additional verified open-source game projects. Projects that are primarily engin
 - **[HexGL](https://github.com/BKcore/HexGL)** — WebGL futuristic racing game.
 - **[Trigger Rally](https://github.com/CodeArtemis/TriggerRally)** — Browser-based arcade rally game.
 - **[Trick or Take](https://github.com/zicojiao/trick-or-take)** — Fast-paced multiplayer Halloween candy heist browser game with real-time Agora RTC voice chat, built with Next.js and Cloudflare Workers.
+- **[Mint Playground](https://github.com/mintdotgg/mint-playground)** — Collection of open-source interactive 3D browser games and spatial web experiences built with Three.js (MIT).
 
 ### Educational, programming & experimental games
 
