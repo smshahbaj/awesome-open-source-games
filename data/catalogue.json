@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 277,
+    "games": 278,
     "reimplementations": 50,
     "engines": 23,
     "tools": 15
@@ -1119,6 +1119,11 @@
         "name": "Thrive",
         "url": "https://github.com/Revolutionary-Games/Thrive",
         "description": "Open-source evolution and life simulation game."
+      },
+      {
+        "name": "Timmy",
+        "url": "https://github.com/w3nl/timmy",
+        "description": "Browser and Android platformer drawn entirely in code, where coloured keys open matching locks across 24 levels."
       },
       {
         "name": "TIS-100",
