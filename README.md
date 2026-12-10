@@ -216,6 +216,7 @@ These entries are intended to be playable games or game projects whose source co
 ## MMO & multiplayer
 
 - **[Open-KO](https://github.com/Open-KO/KnightOnline)** — Knight Online reimplementation project.
+- **[Metacube](https://github.com/metacube-games/metacube.games)** — Free-to-play MIT open-source 3D voxel browser MMO with 16.7M shared blocks, C++20/WASM voxel engine, and Docker self-hosting ([play](https://metacube.games)).
 
 ## Simulation & experimental
 
