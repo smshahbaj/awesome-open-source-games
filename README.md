@@ -34,7 +34,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 
 | Area | Approx. entries |
 | --- | ---: |
-| 🎮 Open-source games | 276 unique |
+| 🎮 Open-source games | 277 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
 | 🧩 Engines & frameworks | 23 unique |
 | 🛠️ Tools & libraries | 15 unique |
@@ -172,6 +172,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[Polly-B-Gone](https://cs.stanford.edu/people/mbostock/polly/)** — Physics-based platform game about a wheeled robot.
 - **[Chromacore](https://github.com/Murkantilism/game-off-2013)** — Game Off-era 2D musical platformer.
 - **[Nodulus](https://github.com/Hyperparticle/nodulus)** — Mathematical puzzle game built around rotating cube-and-rod structures.
+- **[Timmy](https://github.com/w3nl/timmy)** — Browser and Android platformer drawn entirely in code, where coloured keys open matching locks across 24 levels.
 
 ## Racing & sports
 
