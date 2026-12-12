@@ -309,6 +309,7 @@ Additional verified open-source game projects. Projects that are primarily engin
 - **[Wolfcha](https://github.com/oil-oil/wolfcha)** — Werewolf (Mafia) social deduction game where every player is controlled by a language model bot, built with Next.js and TypeScript.
 - **[FreeChess](https://github.com/freechessclub/freechess)** — Open-source online chess software.
 - **[2048](https://github.com/gabrielecirulli/2048)** — Popular open-source sliding-number puzzle.
+- **[Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver)** — Open-source shortest-path BFS engine and ENABLE2K word-chain graph powering the free browser Word Ladder puzzle at [getwordladder.com](https://getwordladder.com/).
 - **[A Dark Room](https://github.com/doublespeakgames/adarkroom)** — Minimalist browser-based incremental adventure game.
 - **[Hextris](https://github.com/Hextris/hextris)** — Fast-paced hexagonal tile puzzle.
 - **[Untrusted](https://github.com/AlexNisnevich/untrusted)** — Meta-JavaScript adventure/puzzle game.
