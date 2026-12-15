@@ -37,7 +37,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 | 🎮 Open-source games | 277 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
 | 🧩 Engines & frameworks | 23 unique |
-| 🛠️ Tools & libraries | 15 unique |
+| 🛠️ Tools & libraries | 16 unique |
 | 📚 Learning resources | 10+ |
 | 🌍 Platforms | Windows · Linux · macOS · Android · Web · BSD · consoles* |
 
@@ -552,6 +552,7 @@ These are **development technologies**, not games. Keeping them separate avoids 
 - **[OpenUPM](https://github.com/openupm/openupm)** — Open Unity package registry tooling.
 - **[MeshLab](https://github.com/cnr-isti-vclab/meshlab)** — 3D mesh processing application.
 - **[Blender](https://github.com/blender/blender)** — Open-source 3D creation suite widely used for game assets.
+- **[Color by Number Palette](https://github.com/soler-yang/color-by-number-palette)** — Zero-dependency OKLab color quantization, shared-arc SVG vector region helper, and WinAnsi PDF 1.4 printable worksheet toolkit powering [playcolorbynumber.com](https://playcolorbynumber.com/).
 
 ---
 
