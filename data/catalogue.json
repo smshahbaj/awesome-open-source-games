@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 278,
+    "games": 279,
     "reimplementations": 50,
     "engines": 23,
     "tools": 16
@@ -604,6 +604,11 @@
         "name": "KaM Remake",
         "url": "https://github.com/Kromster80/kam_remake",
         "description": "Open-source remake of Knights and Merchants."
+      },
+      {
+        "name": "KChess",
+        "url": "https://github.com/ketansingrole/KChess",
+        "description": "Chess game in Rust with a built-in Stockfish opponent from beginner to full strength, rated Lichess play, game review and puzzle training."
       },
       {
         "name": "KeeperRL",
