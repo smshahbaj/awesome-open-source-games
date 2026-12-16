@@ -34,7 +34,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 
 | Area | Approx. entries |
 | --- | ---: |
-| 🎮 Open-source games | 277 unique |
+| 🎮 Open-source games | 278 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
 | 🧩 Engines & frameworks | 23 unique |
 | 🛠️ Tools & libraries | 16 unique |
@@ -213,6 +213,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[FreeCol](https://github.com/FreeCol/freecol)** — Turn-based strategy game inspired by Colonization.
 - **[OpenPanzer](https://github.com/nicupavel/openpanzer)** — Browser-based Panzer General-style strategy game.
 - **[Paper Generals](https://github.com/hehehai/papergenerals)** — Hand-drawn bilingual Chess and Xiangqi (Chinese chess) browser game with AI opponents, daily puzzles, and custom piece drawing.
+- **[KChess](https://github.com/ketansingrole/KChess)** — Chess game in Rust with a built-in Stockfish opponent from beginner to full strength, rated Lichess play, game review and puzzle training.
 
 ## MMO & multiplayer
 
