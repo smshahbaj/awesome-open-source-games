@@ -6,7 +6,7 @@
     "games": 279,
     "reimplementations": 50,
     "engines": 23,
-    "tools": 16
+    "tools": 17
   },
   "entries": {
     "games": [
@@ -1776,6 +1776,11 @@
       }
     ],
     "tools": [
+      {
+        "name": "Animal Taxonomy 365",
+        "url": "https://github.com/soler-yang/animal-taxonomy-365",
+        "description": "Open 6-language Linnaean taxonomy and ecological trait dataset (365 species, MIT/CC0) with interactive web explorer."
+      },
       {
         "name": "Assimp",
         "url": "https://github.com/assimp/assimp",

@@ -37,7 +37,7 @@ This repository is an **index, not a mirror**. The projects listed here remain t
 | 🎮 Open-source games | 278 unique |
 | 🕹️ Classic reimplementations / source ports | 50 unique |
 | 🧩 Engines & frameworks | 23 unique |
-| 🛠️ Tools & libraries | 16 unique |
+| 🛠️ Tools & libraries | 17 unique |
 | 📚 Learning resources | 10+ |
 | 🌍 Platforms | Windows · Linux · macOS · Android · Web · BSD · consoles* |
 
@@ -554,6 +554,7 @@ These are **development technologies**, not games. Keeping them separate avoids 
 - **[MeshLab](https://github.com/cnr-isti-vclab/meshlab)** — 3D mesh processing application.
 - **[Blender](https://github.com/blender/blender)** — Open-source 3D creation suite widely used for game assets.
 - **[Color by Number Palette](https://github.com/soler-yang/color-by-number-palette)** — Zero-dependency OKLab color quantization, shared-arc SVG vector region helper, and WinAnsi PDF 1.4 printable worksheet toolkit powering [playcolorbynumber.com](https://playcolorbynumber.com/).
+- **[Animal Taxonomy 365](https://github.com/soler-yang/animal-taxonomy-365)** — Open 6-language Linnaean taxonomy and ecological trait dataset (365 species, MIT/CC0) with interactive web explorer powering [guesstheanimalgame.com](https://guesstheanimalgame.com/).
 
 ---
 
