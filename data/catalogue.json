@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 279,
+    "games": 280,
     "reimplementations": 50,
     "engines": 23,
     "tools": 17
@@ -99,6 +99,11 @@
         "name": "Beyond All Reason",
         "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
         "description": "Large-scale open-source RTS descended from the Spring ecosystem."
+      },
+      {
+        "name": "Bibo.js",
+        "url": "https://github.com/sootboot12-hub/bibo.js",
+        "description": "Zero-install outdoor 6DoF WebAR game and SDK powered by a 17 KB Rust/Wasm VIO engine, on-device YOLO detection, and QR-shareable trails."
       },
       {
         "name": "Blackvoxel",
