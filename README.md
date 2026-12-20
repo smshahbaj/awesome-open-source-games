@@ -299,6 +299,7 @@ Additional verified open-source game projects. Projects that are primarily engin
 ### Sandbox, simulation & world-building
 
 - **[VoxeLibre](https://github.com/VoxeLibre/VoxeLibre)** — Minecraft-like voxel game for Luanti.
+- **[Bibo.js](https://github.com/sootboot12-hub/bibo.js)** — Zero-install outdoor 6DoF WebAR game and SDK powered by a 17 KB Rust/Wasm VIO engine, on-device YOLO detection, and QR-shareable trails.
 - **[MineClone2](https://git.minetest.land/MineClone2/MineClone2)** — Minecraft-inspired voxel game for Luanti.
 - **[OpenClonk](https://github.com/openclonk/openclonk)** — 2D multiplayer sandbox game with construction and exploration.
 - **[Freeserf](https://github.com/Siedler2/OpenSiedler)** — Open reimplementation of The Settlers.
