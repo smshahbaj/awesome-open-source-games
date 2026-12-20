@@ -6,7 +6,7 @@
     "games": 280,
     "reimplementations": 50,
     "engines": 23,
-    "tools": 17
+    "tools": 18
   },
   "entries": {
     "games": [
@@ -1865,6 +1865,11 @@
         "name": "Tiled",
         "url": "https://github.com/mapeditor/tiled",
         "description": "Flexible 2D level/tile-map editor."
+      },
+      {
+        "name": "Word Ladder BFS Solver",
+        "url": "https://github.com/soler-yang/word-ladder-bfs-solver",
+        "description": "Zero-dependency ENABLE2K shortest-path BFS solver and 4-to-8-letter word-chain graph engine powering getwordladder.com."
       }
     ]
   }
