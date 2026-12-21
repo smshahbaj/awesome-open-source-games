@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 280,
+    "games": 281,
     "reimplementations": 50,
     "engines": 23,
     "tools": 18
@@ -104,6 +104,11 @@
         "name": "Bibo.js",
         "url": "https://github.com/sootboot12-hub/bibo.js",
         "description": "Zero-install outdoor 6DoF WebAR game and SDK powered by a 17 KB Rust/Wasm VIO engine, on-device YOLO detection, and QR-shareable trails."
+      },
+      {
+        "name": "Birdwatching Simulator",
+        "url": "https://github.com/buboware/birdwatch",
+        "description": "Wildlife photography game in which players explore a rainforest on foot or fly a drone alongside migrating geese."
       },
       {
         "name": "Blackvoxel",

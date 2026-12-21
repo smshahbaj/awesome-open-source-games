@@ -222,6 +222,8 @@ These entries are intended to be playable games or game projects whose source co
 
 ## Simulation & experimental
 
+- **[Birdwatching Simulator](https://github.com/buboware/birdwatch)** — Wildlife photography game in which players explore a rainforest on foot or fly a drone alongside migrating geese.
+
 ## Rhythm & music
 
 - **[osu!](https://github.com/ppy/osu)** — Open-source rhythm game with a large community ecosystem.
