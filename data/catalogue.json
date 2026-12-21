@@ -1857,6 +1857,11 @@
         "description": "Open Unity package registry tooling."
       },
       {
+        "name": "Real-World Scale 247",
+        "url": "https://github.com/soler-yang/real-world-scale-247",
+        "description": "CC0 269-item verified metric scale dataset (185 orthographic objects, dinosaurs, landmarks, and planets plus 84 equal-area countries) with Fermi CLI and 1:1 embed."
+      },
+      {
         "name": "SoLoud",
         "url": "https://github.com/jarikomppa/soloud",
         "description": "C/C++ audio engine."

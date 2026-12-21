@@ -557,6 +557,7 @@ These are **development technologies**, not games. Keeping them separate avoids 
 - **[Color by Number Palette](https://github.com/soler-yang/color-by-number-palette)** — Zero-dependency OKLab color quantization, shared-arc SVG vector region helper, and WinAnsi PDF 1.4 printable worksheet toolkit powering [playcolorbynumber.com](https://playcolorbynumber.com/).
 - **[Animal Taxonomy 365](https://github.com/soler-yang/animal-taxonomy-365)** — Open 6-language Linnaean taxonomy and ecological trait dataset (365 species, MIT/CC0) with interactive web explorer powering [guesstheanimalgame.com](https://guesstheanimalgame.com/).
 - **[Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver)** — Zero-dependency ENABLE2K shortest-path BFS solver and 4-to-8-letter word-chain graph engine powering [getwordladder.com](https://getwordladder.com/).
+- **[Real-World Scale 247](https://github.com/soler-yang/real-world-scale-247)** — CC0 269-item verified metric scale dataset (185 orthographic objects, dinosaurs, landmarks, and planets plus 84 equal-area countries) with Fermi CLI and ad-free 1:1 embed powering [playsizecomparison.com](https://playsizecomparison.com/).
 
 ---
 
