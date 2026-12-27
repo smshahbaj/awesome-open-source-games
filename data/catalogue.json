@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 281,
+    "games": 282,
     "reimplementations": 50,
     "engines": 23,
     "tools": 18
@@ -554,6 +554,11 @@
         "name": "Goblin Camp",
         "url": "https://github.com/merlin91/goblin-camp",
         "description": "Colony simulation game."
+      },
+      {
+        "name": "Grainfall",
+        "url": "https://github.com/snoopyzak/grainfall",
+        "description": "Falling-sand sandbox with 20 reacting elements, written in C++20 and played in the browser through WebAssembly."
       },
       {
         "name": "Hedgewars",

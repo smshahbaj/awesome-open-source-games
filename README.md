@@ -199,6 +199,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[Thrive](https://github.com/Revolutionary-Games/Thrive)** — Open-source evolution and life simulation game.
 - **[EmptyEpsilon](https://github.com/daid/EmptyEpsilon)** — Multiplayer bridge simulator inspired by science-fiction starship crews.
 - **[Cataclysm: Bright Nights](https://github.com/cataclysmbnteam/Cataclysm-BN)** — Community fork of Cataclysm: DDA.
+- **[Grainfall](https://github.com/snoopyzak/grainfall)** — Falling-sand sandbox with 20 reacting elements, written in C++20 and played in the browser through WebAssembly.
 
 ## Puzzle, board & card
 
