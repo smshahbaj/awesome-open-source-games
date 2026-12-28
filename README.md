@@ -200,6 +200,7 @@ These entries are intended to be playable games or game projects whose source co
 - **[EmptyEpsilon](https://github.com/daid/EmptyEpsilon)** — Multiplayer bridge simulator inspired by science-fiction starship crews.
 - **[Cataclysm: Bright Nights](https://github.com/cataclysmbnteam/Cataclysm-BN)** — Community fork of Cataclysm: DDA.
 - **[Grainfall](https://github.com/snoopyzak/grainfall)** — Falling-sand sandbox with 20 reacting elements, written in C++20 and played in the browser through WebAssembly.
+- **[ALIS — World Reborn](https://github.com/fallintodusk/alis)** — Open-source Unreal Engine 5 project reconstructing real places into playable worlds, starting with survival gameplay.
 
 ## Puzzle, board & card
 

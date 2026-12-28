@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 282,
+    "games": 283,
     "reimplementations": 50,
     "engines": 23,
     "tools": 18
@@ -54,6 +54,11 @@
         "name": "AAAAXY",
         "url": "https://github.com/divverent/aaaaxy",
         "description": "Nonlinear 2D puzzle-platformer set in impossible spaces."
+      },
+      {
+        "name": "ALIS — World Reborn",
+        "url": "https://github.com/fallintodusk/alis",
+        "description": "Open-source Unreal Engine 5 project reconstructing real places into playable worlds, starting with survival gameplay."
       },
       {
         "name": "Ananias",
