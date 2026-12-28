@@ -507,6 +507,7 @@ These projects are especially useful for studying reverse engineering, compatibi
 - **[Descent 3](https://github.com/DescentDevelopers/Descent3)** — Classic six-degree-of-freedom shooter released open-source by the original developers.
 - **[Openage](https://github.com/SFTtech/openage)** — Free, open-source clone of the Age of Empires II engine.
 - **[Romanov's Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance)** — Remake of Command & Conquer: Red Alert 2 built on the OpenRA engine.
+- **[WCCF Online](https://github.com/Mine-FNL/wccf-online)** — Browser-based fan recreation of Sega's World Club Champion Football arcade collectible-card football manager, with a deterministic match engine and no original game files required.
 
 ---
 
