@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "release_date": "2025-08-13",
   "counts": {
-    "games": 283,
+    "games": 284,
     "reimplementations": 50,
     "engines": 23,
     "tools": 18
@@ -964,6 +964,11 @@
         "name": "Reia",
         "url": "https://github.com/Quaint-Studios/Reia",
         "description": "Action-adventure MMO RPG focused on story, combat, and open-world sandbox adventure, built with Godot, Rust, and Zig."
+      },
+      {
+        "name": "RepoQuest",
+        "url": "https://github.com/metraflaxtech-png/repoquest",
+        "description": "Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, grouped into districts with links between them."
       },
       {
         "name": "ReTux",
