@@ -337,6 +337,7 @@ Additional verified open-source game projects. Projects that are primarily engin
 - **[TIS-100](https://github.com/ian-albert/tis-100)** — Community implementations inspired by assembly-programming puzzle games.
 - **[0hh1](https://0hh1.com/)** — Logic puzzle game.
 - **[Game of Life](https://github.com/topics/conway-game-of-life)** — Large collection of open implementations and interactive variants.
+- **[RepoQuest](https://github.com/metraflaxtech-png/repoquest)** — Browser game that turns a public GitHub repository into a walkable pixel-art map of its main files, grouped into districts with links between them.
 
 ## Additional open-source game projects
 
